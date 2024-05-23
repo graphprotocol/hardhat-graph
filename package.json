@@ -1,6 +1,6 @@
 {
   "name": "@graphprotocol/hardhat-graph",
-  "version": "0.1.0-alpha.2",
+  "version": "0.1.1",
   "license": "(Apache-2.0 OR MIT)",
   "description": "Hardhat plugin for Ethereum developers to build subgraphs alongside their smart contracts",
   "main": "dist/index.js",
@@ -16,7 +16,7 @@
     "README.md"
   ],
   "devDependencies": {
-    "@graphprotocol/graph-cli": ">=0.44.0",
+    "@graphprotocol/graph-cli": "^0.72.1",
     "@graphprotocol/graph-ts": ">=0.29.3",
     "@types/mocha": "^9.0.0",
     "@types/node": "^12.20.50",
